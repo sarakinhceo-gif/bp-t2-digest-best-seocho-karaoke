@@ -21,6 +21,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="PRISM 7장이 알려준 ACL, 네가 보는 업소 리뷰는 표면 로고일 뿐이다">
   <meta property="og:description" content="PRISM 슬라이드의 ACL 구조에서 착안해, 표면적인 용어나 후기 뒤에 숨은 조건부 안내와 메타데이터를 다각도로 분석하는 시각을 정리한 필드 노트입니다.">
   <meta property="og:type" content="website">
